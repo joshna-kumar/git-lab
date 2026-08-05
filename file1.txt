@@ -3,3 +3,4 @@ This is the master version.
 =======
 This is the feature-conflict version.
 >>>>>>> feature-conflict
+This file was edited on GitHub.
