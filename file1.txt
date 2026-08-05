@@ -1,6 +1,2 @@
-<<<<<<< HEAD
-This is the master version.
-=======
-This is the feature-conflict version.
->>>>>>> feature-conflict
+This file contains changes from both master and feature-conflict branches.
 This file was edited on GitHub.
